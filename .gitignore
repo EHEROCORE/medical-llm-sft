@@ -1,0 +1,15 @@
+__pycache__/
+.pytest_cache/
+.ruff_cache/
+.venv*/
+.uv-cache/
+.hf-cache/
+*.egg-info/
+data/processed/
+outputs/
+reports/
+_colab_hard_dpo_pack/
+_tmp*/
+*_results*/
+*.zip
+*.pyc

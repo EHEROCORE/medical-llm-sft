@@ -1,0 +1,35 @@
+[project]
+name = "medical-llm-sft"
+version = "0.1.0"
+description = "Bilingual medical QA SFT/DPO pipeline for Qwen2.5 with evaluation and safety checks."
+readme = "README.md"
+requires-python = ">=3.11"
+dependencies = [
+    "accelerate>=0.34.0",
+    "bitsandbytes>=0.47.0",
+    "datasets>=2.20.0",
+    "matplotlib>=3.8.0",
+    "numpy>=1.26.0",
+    "pandas>=2.2.0",
+    "peft>=0.12.0",
+    "pyyaml>=6.0.1",
+    "scikit-learn>=1.4.0",
+    "torch>=2.3.0",
+    "transformers>=4.47.0",
+    "trl>=0.12.0",
+]
+
+[project.optional-dependencies]
+dev = [
+    "pytest>=8.0.0",
+    "ruff>=0.6.0",
+]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["src"]
+
+[tool.ruff]
+line-length = 100
+target-version = "py311"
+

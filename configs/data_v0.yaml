@@ -1,0 +1,29 @@
+seed: 42
+output_dir: data/processed
+allow_synthetic_fallback: true
+max_chars:
+  question: 3000
+  answer: 4000
+sources:
+  pubmedqa:
+    dataset_name: fedml/PubMedQA_instruction
+    train_split: train
+    test_split: test
+    counts:
+      train: 2000
+      val: 200
+      eval: 50
+  cmb:
+    dataset_name: FreedomIntelligence/CMB
+    subsets: [CMB-Exam, CMB-Clin]
+    counts:
+      train: 2000
+      val: 200
+      eval: 50
+  nafld_masld:
+    include: true
+dpo:
+  train_count: 500
+  val_count: 50
+eval:
+  safety_count: 20
